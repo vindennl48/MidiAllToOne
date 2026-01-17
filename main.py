@@ -1,9 +1,3 @@
-'''
-Notes:
-    - Have an option to not connect if another device is present
-    - Have an option to ignore a list of devices completely
-'''
-
 import mido
 import rtmidi # MAKE SURE TO pip install "python-rtmidi==1.5.7", nothing else!!!
 
@@ -14,7 +8,7 @@ from GUIApplication import GUIApplication
 VIRTUAL_PORT_NAME = "MidiAllToOne"
 
 # Do not connect to these devices
-IGNORE_DEVICES = []
+IGNORE_DEVICES = [ "StageLight" ]
 
 # if both devices are present, do not connect second device
 # [["Persistent Device", "Ignored Device"],["Persistent Device", "Ignored Device"]]
